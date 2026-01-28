@@ -73,7 +73,7 @@ async function subscribeToBeehiiv(email) {
                 email: email,
                 reactivate_existing: true,
                 send_welcome_email: true,
-                utm_source: 'ceo_test_quiz',
+                utm_source: 'five_drivers_quiz',
                 utm_medium: 'website',
                 utm_campaign: 'quiz_signup'
             })
